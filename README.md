@@ -39,8 +39,7 @@ This repository contains the source code for my personal portfolio website.
 
 ## Live Website
 
-"Visit My Portfolio" (YOUR-LIVE-WEBSITE-URL)
-
+Visit My Portfolio: https://altamash-analyst.github.io/portfolio-website/
 ## Contact
 
 Altamash
